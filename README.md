@@ -1,5 +1,8 @@
 # Cisco Ethical Hacker
 
+![Course Overview](assets/course-overview.png)
+
+
 Este repositorio reúne la evidencia de finalización del curso **Cisco Networking Academy – Ethical Hacker**, así como una recopilación de los principales conocimientos que reforzaron mi formación durante su desarrollo.
 
 ## Estructura del repositorio
